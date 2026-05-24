@@ -1,18 +1,40 @@
-👋
+# Badis W
 
-<!--
-**m0uillekhiya/m0uillekhiya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiant en Bachelor IT (Systèmes et Réseaux) à La Plateforme (Marseille) / Cybersup (Paris). Après un parcours en Électrotechnique, j'ai pivoté vers l'infrastructure et la sécurité avec un objectif précis : À terme, mon objectif est d'obtenir un Master afin de me spécialiser en tant qu'Analyste SOC.
 
-Here are some ideas to get you started:
+Je cherche actuellement une alternance en administration systèmes, réseaux ou support IT (Marseille, Paris ou Télétravail).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...!
+---
 
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-![github-header-image](https://github.com/user-attachments/assets/59e5d9e7-40d9-437a-be76-a8a9f2c9a66c)
+### Tech Stack & Intérêts
+
+* **Ops & Systèmes :** Administration Linux (Debian, Red Hat), Windows Server, Samba AD.
+* **Réseaux :** Architecture et segmentation (VLAN), routage, Cisco, services essentiels (DNS, DHCP, VPN).
+* **Virtualisation :** Proxmox VE, VMware ESXi, Hyper-V, XCP-ng, Docker.
+* **Sécurité & Scripting :** Automatisation (Bash, Python, Lua), monitoring, analyse de logs, durcissement système.
+
+---
+
+### Projets & Cybersécurité
+
+#### Déploiement d'un Mini SI d'Entreprise Sécurisé
+*Simulation d'une infrastructure PME pour 10 utilisateurs (Déc. 2025 - Janv. 2026)*.
+* Mise en place d'un serveur Debian 13.3.0 en cœur de réseau.
+* Configuration d'un contrôleur de domaine Samba AD pour la gestion centralisée (13 comptes).
+* Déploiement et isolation de 6 services (DNS, DHCP, VoIP Asterisk, VPN, TrueNAS en RAID 1) via 3 VLANs distincts sur 5 machines virtuelles.
+
+#### Labs & Compétitions
+* **Hack'In 2026 :** Classé dans le TOP 12 (focus sur les catégories Forensic et OSINT).
+* **Root-Me PRO :** Entraînement continu sur le parcours Analyste SOC Niveau 1 (traitement d'incidents, analyse de logs).
+* **Certifications :** Préparation de la certification RHCSA (Red Hat Certified System Administrator, examen prévu pour juillet 2026). Titulaire du MOOC RGPD de la CNIL.
+
+---
+
+### Parcours académique
+
+* **Bachelor IT — Administrateur Systèmes et Réseaux** | La Plateforme (2024 - 2027)
+* **BTS Électrotechnique** | Lycée Jean-Perrin (2022 - 2024)
+
+---
+
+🌐 [Mon profil GitHub](https://github.com/m0uillekhiya)
