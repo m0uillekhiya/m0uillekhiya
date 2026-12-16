@@ -1,37 +1,94 @@
 # Badis W
 
-Étudiant en Bachelor IT (Systèmes et Réseaux) à La Plateforme (Marseille) / Cybersup (Paris). Après un parcours en Électrotechnique, j'ai pivoté vers l'infrastructure et la sécurité avec un objectif précis : À terme, mon objectif est d'obtenir un Master afin de me spécialiser en tant qu'Analyste SOC.
+**Admin systèmes & réseaux · Analyste SOC N1 en formation**
 
-Je cherche actuellement une alternance en administration systèmes, réseaux ou support IT (Marseille, Paris ou Télétravail).
+Je suis en alternance au support N1/N2 chez Alternence (Versailles) et en Bachelor Administrateur d'Infrastructures Sécurisées (RNCP37680) chez Cybersup / La Plateforme.
+Mon objectif : rejoindre un SOC. Je m'y prépare avec Root-Me Pro, TryHackMe et la BTL1, et je fais des CTF orientés blue team (forensic, OSINT, stégano).
 
----
-
-### Tech Stack & Intérêts
-
-* **Développement & Scripting :** Automatisation (Python, Lua, Bash), fondamentaux du Web (HTML/CSS, bases PHP/JS), notions de programmation en C.
-* **Ops & Systèmes :** Administration Linux (Debian, Red Hat), Windows Server, Samba AD.
-* **Réseaux :** Architecture et segmentation (VLAN), routage, Cisco, services essentiels (DNS, DHCP, VPN).
-* **Virtualisation & Conteneurs :** Proxmox VE, VMware ESXi, Hyper-V, XCP-ng, Docker.
-* **Sécurité & Monitoring :** Analyse de logs, durcissement système, détection d'incidents.
+📍 Paris · 🔎 Je cherche une alternance SOC / sécurité pour 2027
 
 ---
 
-### Projets & Cybersécurité
+## 🛡️ Parcours SOC N1
 
-#### Déploiement d'un Mini SI d'Entreprise Sécurisé
-*Simulation d'une infrastructure PME pour 10 utilisateurs (Déc. 2025 - Janv. 2026).*
-* Mise en place d'un serveur Debian 13.3.0 en cœur de réseau.
-* Configuration d'un contrôleur de domaine Samba AD pour la gestion centralisée (13 comptes).
-* Déploiement et isolation de 6 services (DNS, DHCP, VoIP Asterisk, VPN, TrueNAS en RAID 1) via 3 VLANs distincts sur 5 machines virtuelles.
+| Plateforme / Certification | Statut |
+|---|---|
+| Root-Me Pro : Analyste SOC niveau 1 | 🔄 En cours |
+| TryHackMe : SOC Level 1 | 🔄 En cours |
+| TryHackMe : Cyber Security 101 | ✅ Terminé |
+| TryHackMe : Pre Security | ✅ Terminé |
+| Blue Team Level 1 (BTL1) | 📚 En préparation |
+| Red Hat RH124 / RH134 | 🔄 En cours |
+| MOOC RGPD (CNIL) | ✅ Terminé |
 
-#### Labs & Compétitions
-* **Hack'In 2026 :** Classé dans le TOP 12 (focus sur les catégories Forensic et OSINT).
-* **Root-Me PRO :** Entraînement continu sur le parcours Analyste SOC Niveau 1 (traitement d'incidents, analyse de logs).
-* **Certifications :** Préparation de la certification RHCSA (Red Hat Certified System Administrator, examen prévu pour juillet 2026). Titulaire du MOOC RGPD de la CNIL.
+Ce que je travaille en ce moment : analyse de logs, triage d'alertes, investigation réseau avec Wireshark, forensic.
 
 ---
 
-### Parcours académique
+## 🚩 CTF
 
-* **Bachelor IT — Administrateur Systèmes et Réseaux** | La Plateforme (2024 - 2027)
-* **BTS Électrotechnique** | Lycée Jean-Perrin (2022 - 2024)
+| Événement | Classement |
+|---|---|
+| PYR-CTF | **Top 5** |
+| Hexagone | **Top 9** |
+| Hack'In 2026 | **Top 12** |
+| Bpifrance.io · DeepThreats · CyberV · CSSCTF 2026 | Participation |
+
+Mes catégories : **Forensic · OSINT · Stéganographie · Misc**
+
+---
+
+## 🏗️ Projets
+
+### [Mini SI d'entreprise : PME de 10 personnes](https://github.com/m0uillekhiya/Mini-SI-d-Entreprise)
+J'ai conçu et déployé seul l'infrastructure complète d'une PME fictive.
+
+- Serveur **Debian 13** pour l'infrastructure et la gestion réseau
+- Contrôleur de domaine **Samba AD** : 13 comptes (employés, admins, services)
+- Téléphonie interne **Asterisk** (VoIP)
+- Stockage **TrueNAS** en **RAID 1**
+- **5 VM** et réseau découpé en **3 VLAN** (admin, utilisateurs, serveurs)
+- Services : DNS, DHCP, AD, VoIP, stockage, VPN
+
+### Write-ups CTF
+- [TUCTF 2026](https://github.com/m0uillekhiya/TUCTF2026-writeups) : mes solutions détaillées
+
+### Labs d'administration
+- [Administration Linux](https://github.com/m0uillekhiya/tp-administration-linux) : RHEL 9 / Ubuntu 24, LVM, post-installation
+- [DHCP, DNS, FTP et SSH](https://github.com/m0uillekhiya/DHCP-DNS-FTP-et-SSH) : déploiement de services réseau
+
+### Jeu Roblox en Lua
+- Systèmes d'économie, de combat et de progression, et sauvegarde des données
+- Tests de vulnérabilités internes et correction de bugs
+
+---
+
+## 💼 En entreprise : Support IT N1/N2 (Alternence)
+
+- Traitement des tickets et dépannage à distance sur Windows et Mac
+- Gestion de parc avec **NinjaRMM**
+- DNS/DHCP, **VPN WatchGuard**, diagnostics en ligne de commande
+- Préparation des NAS, switchs et baies réseau
+- Déploiement de Microsoft 365, SharePoint, OneDrive et Adobe
+- Sensibilisation des utilisateurs au phishing
+
+---
+
+## 🧰 Outils
+
+**Sécurité :** Wireshark · Burp Suite · Nmap · Kali Linux
+**Systèmes :** Linux (Debian, RHEL) · Windows Server · Active Directory · Bash · Python
+**Infra :** VMware ESXi · Proxmox · Hyper-V · XCP-ng · TrueNAS · Docker · Cisco IOS
+**Pro :** NinjaRMM · Microsoft 365 · WatchGuard
+
+---
+
+## 🎓 Formation
+
+- **Bachelor Administrateur d'Infrastructures Sécurisées** (RNCP37680) · Cybersup / La Plateforme · 2024 – 2027
+- **BTS Électrotechnique** · Lycée Jean-Perrin · 2022 – 2024
+
+---
+
+## 📫 Contact
+
