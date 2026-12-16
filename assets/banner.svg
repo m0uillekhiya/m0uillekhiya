@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0D1117"/><stop offset="1" stop-color="#1F8A5B"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 0H1200V150C1000 200 800 110 600 150C400 190 200 120 0 160Z" fill="url(#g)"/>
+  <text x="600" y="82" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="54" font-weight="700" fill="#FFFFFF">Badis W</text>
+  <text x="600" y="122" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" fill="#C9F5E0">SysAdmin &amp; Réseaux • Analyste SOC N1 en formation</text>
+</svg>

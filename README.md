@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F8A5B&height=170&section=header&text=Badis%20W&fontColor=FFFFFF&fontSize=50&fontAlignY=36&desc=SysAdmin%20%26%20R%C3%A9seaux%20%E2%80%A2%20Analyste%20SOC%20N1%20en%20formation&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Badis W" />
+<img src="assets/banner.svg" width="100%" alt="Badis W" />
 
 <div align="center">
 
@@ -89,4 +89,4 @@ Je me prépare au poste d'**analyste SOC N1** (analyse de logs, triage d'alertes
 <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" /> <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" /> <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" /> <img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square" /> <img src="https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white" /> <img src="https://img.shields.io/badge/Red_Hat-EE0000?style=flat-square&logo=redhat&logoColor=white" /> <img src="https://img.shields.io/badge/Windows_Server-0078D6?style=flat-square" /> <img src="https://img.shields.io/badge/Active_Directory-0078D6?style=flat-square" />
 <img src="https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white" /> <img src="https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white" /> <img src="https://img.shields.io/badge/TrueNAS-0095D5?style=flat-square&logo=truenas&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/Cisco_IOS-1BA0D7?style=flat-square&logo=cisco&logoColor=white" /> <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F8A5B,100:0D1117&height=90&section=footer" width="100%" alt="" />
+<img src="assets/footer.svg" width="100%" alt="" />
